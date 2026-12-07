@@ -1,0 +1,20 @@
+
+{
+    "name": "mqtt-engine-source",
+    "config": {
+      "connector.class": "io.lenses.streamreactor.connect.mqtt.source.MqttSourceConnector",
+      "tasks.max": "1",
+      "connect.mqtt.hosts": "tcp://mosquitto:1883",
+      "connect.mqtt.kcql": "INSERT INTO iot.engines.telemetry SELECT * FROM sensors/engines/telemetry WITHCONVERTER=`io.lenses.streamreactor.connect.converters.source.JsonSimpleConverter` WITHKEY(unit_id)",
+      "connect.mqtt.client.id": "maintipredictive_mqtt_source",
+      "connect.mqtt.service.quality": "1",
+      "connect.mqtt.clean": "true",
+      "connect.mqtt.timeout": "3000",
+      "connect.mqtt.keep.alive": "5000",
+      "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+      "key.converter.schemas.enable": "false",
+      "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+      "value.converter.schemas.enable": "false"
+    }
+  }
+  
