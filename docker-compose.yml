@@ -56,3 +56,67 @@ services:
     volumes:
       - ./kafka-connect/connect-distributed.properties:/opt/kafka/config/connect-distributed.properties:ro
     restart: unless-stopped
+  # Stockage objet S3 compatible pour le Lakehouse
+  minio:
+    image: docker.io/pgsty/silo:RELEASE.2026-12-07T07-00-00Z
+    container_name: minio
+    command: server /data --console-address ":9001"
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin123
+    volumes:
+      - minio_data:/data
+    restart: unless-stopped
+
+
+  # Spark Master
+  spark-master:
+    image: apache/spark:4.1.2
+    container_name: spark-master
+    hostname: spark-master
+    command:
+      - /opt/spark/bin/spark-class
+      - org.apache.spark.deploy.master.Master
+      - --host
+      - spark-master
+      - --port
+      - "7077"
+      - --webui-port
+      - "8080"
+    ports:
+      - "7077:7077"
+      - "8080:8080"
+    environment:
+      AWS_ACCESS_KEY_ID: ${MINIO_ROOT_USER}
+      AWS_SECRET_ACCESS_KEY: ${MINIO_ROOT_PASSWORD}
+    volumes:
+      - ./ali_ingestion_lakehouse/spark:/opt/spark-apps
+      - ./data/spark-checkpoints:/opt/spark/checkpoints
+    restart: unless-stopped
+
+  # Spark Worker
+  spark-worker:
+    image: apache/spark:4.1.2
+    container_name: spark-worker
+    hostname: spark-worker
+    depends_on:
+      - spark-master
+    command:
+      - /opt/spark/bin/spark-class
+      - org.apache.spark.deploy.worker.Worker
+      - spark://spark-master:7077
+      - --webui-port
+      - "8081"
+      - --cores
+      - "2"
+      - --memory
+      - "2g"
+    ports:
+      - "8081:8081"
+    restart: unless-stopped
+
+volumes:
+  minio_data:

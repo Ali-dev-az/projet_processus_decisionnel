@@ -1,0 +1,1748 @@
+{
+    "project": "MaintiPredictive",
+    "dataset": "Silver Engine Telemetry",
+    "rows": 10,
+    "columns": 28,
+    "great_expectations_version": "1.25.0",
+    "success": true,
+    "statistics": {
+        "evaluated_expectations": 64,
+        "successful_expectations": 64,
+        "unsuccessful_expectations": 0,
+        "success_percent": 100.0
+    },
+    "results": {
+        "success": true,
+        "results": [
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "unit_id"
+                    },
+                    "meta": {},
+                    "id": "e04c3c95-01cd-4ef0-a6f0-e6c79aee1f74",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "unit_id"
+                    },
+                    "meta": {},
+                    "id": "c0e96804-8d8c-4d07-98c5-23ba0b9716fb",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "unit_id",
+                        "min_value": 1.0
+                    },
+                    "meta": {},
+                    "id": "d75d32e3-e1de-4565-b497-8deb0766993a",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "time_cycles"
+                    },
+                    "meta": {},
+                    "id": "0aa3946d-1658-44d6-a9bd-2f835a077c26",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "time_cycles"
+                    },
+                    "meta": {},
+                    "id": "5e69f6e0-0deb-4e99-9e94-0c0364d37342",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "time_cycles",
+                        "min_value": 1.0
+                    },
+                    "meta": {},
+                    "id": "07eba22d-0c2b-421f-bda4-865aa29a63fd",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "event_timestamp"
+                    },
+                    "meta": {},
+                    "id": "1b3aa8d6-61d2-44f4-a963-313244496304",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "event_timestamp"
+                    },
+                    "meta": {},
+                    "id": "3bc1a62d-ae1a-4f76-8ba9-68148692e4a9",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "source_name"
+                    },
+                    "meta": {},
+                    "id": "7392aa1e-c664-400f-8217-7d4f144d9229",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "source_name"
+                    },
+                    "meta": {},
+                    "id": "c8322e87-feec-4634-a2eb-50bb24274336",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "op_setting_1"
+                    },
+                    "meta": {},
+                    "id": "54c54915-be39-4ae8-a4d3-18f9d771ebe6",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "op_setting_1"
+                    },
+                    "meta": {},
+                    "id": "ac381536-68e0-47b7-be44-8c46898a36a0",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "op_setting_1",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "b47c7bd9-1f51-4501-9cc7-5fd60103cdcc",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "op_setting_2"
+                    },
+                    "meta": {},
+                    "id": "29ce155a-a881-4fef-bfb6-10e67bcd6b22",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "op_setting_2"
+                    },
+                    "meta": {},
+                    "id": "2c2fac21-d017-4247-bf35-0d951524a3c6",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "op_setting_2",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "e99c43a3-dac3-49d7-9791-e58bae6cd28a",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "op_setting_3"
+                    },
+                    "meta": {},
+                    "id": "f45c206d-e6b7-4dc2-a30f-e5e8e2e5b797",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "op_setting_3"
+                    },
+                    "meta": {},
+                    "id": "87bcaaae-8014-4a9e-94d3-9441afc003d9",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "op_setting_3",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "3091d215-215a-4c28-953d-60145cd63ac7",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_2"
+                    },
+                    "meta": {},
+                    "id": "34a98e3d-4a43-407e-ae11-4552d212dfb1",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_2"
+                    },
+                    "meta": {},
+                    "id": "cc59362c-b32b-494a-bd17-6e61f3458131",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_2",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "9f8f71ba-dc4b-4156-a613-f1ffd4d702c0",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_3"
+                    },
+                    "meta": {},
+                    "id": "9bb82412-a21c-4d34-88e7-47565e6ac9e7",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_3"
+                    },
+                    "meta": {},
+                    "id": "027197da-763c-4f8d-9e96-1d8bd1da4f4a",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_3",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "a2357e94-f8e4-4590-a64d-d682bd9be23d",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_4"
+                    },
+                    "meta": {},
+                    "id": "0ce5e9b8-da30-4921-8be2-57cf9370e6f5",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_4"
+                    },
+                    "meta": {},
+                    "id": "64c9b384-4317-457d-8b60-457fa7eb2527",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_4",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "7dc20806-70ad-4a96-89b1-9bced682de87",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_6"
+                    },
+                    "meta": {},
+                    "id": "725830ee-33f0-4624-a6c4-a5dad063414f",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_6"
+                    },
+                    "meta": {},
+                    "id": "6507dfc4-6fe4-4013-a0cd-0d011a243329",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_6",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "5f0bad53-342c-4722-9b9f-444e49209695",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_7"
+                    },
+                    "meta": {},
+                    "id": "9a61c54c-892f-4567-81e9-9b78ecb37a54",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_7"
+                    },
+                    "meta": {},
+                    "id": "a064ff7c-636b-447c-9cc7-c1f5cb51f391",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_7",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "e30184b4-373e-455d-a7a6-16033b0e9351",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_8"
+                    },
+                    "meta": {},
+                    "id": "f77d0433-17f0-43b8-b865-5c90cb89f1bc",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_8"
+                    },
+                    "meta": {},
+                    "id": "d106f597-8aeb-4f52-9ca1-9e50af6362b4",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_8",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "fe4a5f63-8b18-498b-ba7e-832545243035",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_9"
+                    },
+                    "meta": {},
+                    "id": "df10077f-8a4a-4013-808f-717e418695a7",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_9"
+                    },
+                    "meta": {},
+                    "id": "8024cbfb-6451-4759-818a-ef06ee2de5aa",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_9",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "5e39b257-2151-441c-a9f7-da229408c2fc",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_11"
+                    },
+                    "meta": {},
+                    "id": "59f41960-5a19-46c0-a23d-e6bf059fbe0c",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_11"
+                    },
+                    "meta": {},
+                    "id": "4eaa3a3d-c321-4967-80f6-a50d5ce00f47",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_11",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "25e90c4b-f8d8-421a-b429-54212f56274e",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_12"
+                    },
+                    "meta": {},
+                    "id": "de79a43a-d3ca-4731-b30c-ea70c4a2fd15",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_12"
+                    },
+                    "meta": {},
+                    "id": "8b61e651-9859-425a-a80d-9a6be72a9bcf",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_12",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "258dd4f2-ba4d-4f65-8cae-055ec14ea354",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_13"
+                    },
+                    "meta": {},
+                    "id": "e12307b5-2e64-4d49-abb1-6d7d7b5f5809",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_13"
+                    },
+                    "meta": {},
+                    "id": "b3a0cb43-2448-4cea-babe-c88774fd1109",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_13",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "95a93c83-6db0-432b-be76-8b2d06ba3fcc",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_14"
+                    },
+                    "meta": {},
+                    "id": "5c21413a-9b38-4903-97d5-daca4eaa4e2a",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_14"
+                    },
+                    "meta": {},
+                    "id": "b3cc5f74-bb7b-4a27-b5e7-8bee633911d5",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_14",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "ea80f0e6-1565-4e95-ada0-23e1e3ef80bb",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_15"
+                    },
+                    "meta": {},
+                    "id": "414711fd-facf-4c93-8d54-bed6c58d1c91",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_15"
+                    },
+                    "meta": {},
+                    "id": "fabc307f-3f1f-4bf5-b4f1-93dca971843d",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_15",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "afbdb913-12ec-4289-b523-f41339e2b281",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_17"
+                    },
+                    "meta": {},
+                    "id": "4f8b2366-dd61-4c81-8448-105776477995",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_17"
+                    },
+                    "meta": {},
+                    "id": "0af017d7-2f56-470e-b93b-8b68cbfa8b2e",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_17",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "5be3e004-cbc4-4e33-a10c-3bcc83f25475",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_20"
+                    },
+                    "meta": {},
+                    "id": "2fa586e2-f44f-4c55-af5e-9afcbc3030c6",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_20"
+                    },
+                    "meta": {},
+                    "id": "e1d5c5f7-e997-428e-8e45-796e74d7b89d",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_20",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "e7fc5da2-0f2e-4761-a167-de818ac0a097",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_to_exist",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_21"
+                    },
+                    "meta": {},
+                    "id": "0472b1f9-4e05-4299-be53-028d03ec4e11",
+                    "severity": "critical"
+                },
+                "result": {},
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_not_be_null",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_21"
+                    },
+                    "meta": {},
+                    "id": "666c04df-8241-4cdf-9123-9586ca9fadc8",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            },
+            {
+                "success": true,
+                "expectation_config": {
+                    "type": "expect_column_values_to_be_between",
+                    "kwargs": {
+                        "batch_id": "silver_datasource-silver_asset",
+                        "column": "s_21",
+                        "min_value": -1e+308,
+                        "max_value": 1e+308
+                    },
+                    "meta": {},
+                    "id": "387736b0-1394-418e-a433-d93facc99381",
+                    "severity": "critical"
+                },
+                "result": {
+                    "element_count": 10,
+                    "unexpected_count": 0,
+                    "unexpected_percent": 0.0,
+                    "partial_unexpected_list": [],
+                    "missing_count": 0,
+                    "missing_percent": 0.0,
+                    "unexpected_percent_total": 0.0,
+                    "unexpected_percent_nonmissing": 0.0,
+                    "partial_unexpected_counts": [],
+                    "partial_unexpected_index_list": []
+                },
+                "meta": {},
+                "exception_info": {
+                    "raised_exception": false,
+                    "exception_traceback": null,
+                    "exception_message": null
+                }
+            }
+        ],
+        "suite_name": "silver_quality_suite",
+        "suite_parameters": {},
+        "statistics": {
+            "evaluated_expectations": 64,
+            "successful_expectations": 64,
+            "unsuccessful_expectations": 0,
+            "success_percent": 100.0
+        },
+        "meta": {
+            "great_expectations_version": "1.25.0",
+            "batch_spec": {
+                "batch_data": "PandasDataFrame"
+            },
+            "batch_markers": {
+                "ge_load_time": "20261208T201004.433962Z",
+                "pandas_data_fingerprint": "d320c41576ab768bbcae2672833aaf6f"
+            },
+            "active_batch_definition": {
+                "datasource_name": "silver_datasource",
+                "data_connector_name": "fluent",
+                "data_asset_name": "silver_asset",
+                "batch_identifiers": {
+                    "dataframe": "<DATAFRAME>"
+                }
+            },
+            "validation_id": "eb6a71df-b771-4844-bb7d-ecf8456cd386",
+            "checkpoint_id": null,
+            "run_id": {
+                "run_name": null,
+                "run_time": "2026-12-08T20:10:04.603629+00:00"
+            },
+            "validation_time": "2026-12-08T20:10:04.603629+00:00",
+            "batch_parameters": {
+                "dataframe": "<DATAFRAME>"
+            }
+        },
+        "id": null
+    }
+}

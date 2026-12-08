@@ -1,3 +1,24 @@
-/.venv
-/data
 
+# Environnement Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Données et fichiers générés
+/data/
+mosquitto/data/
+mosquitto/log/
+
+# Plugins Kafka Connect téléchargés
+/kafka-connect/plugins/mqtt/
+
+# Secrets et variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Fichiers système
+.DS_Store
+
+# Exports temporaires de validation Spark
+/ali_ingestion_lakehouse/spark/silver_validation_export/
